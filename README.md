@@ -259,6 +259,7 @@ If you want to contribute to this list (please do), send me a pull request or co
 * **Financial Sentiment**
     * [Financial PhraseBank](https://www.researchgate.net/publication/251231364_FinancialPhraseBank-v10) - Sentences from financial news categorized by sentiment
     * TweetFinSent - Twitter financial sentiment with 69.54% SOTA accuracy (2023)
+    * [Agents Unite](https://github.com/rahiakil/agents-unite) - Daily US equity news and sentiment ledger stored as per-ticker yearly JSONL, MIT, with a public accuracy scorecard
 
 * **Healthcare/Mental Health**
     * Mental Health sentiment datasets for student wellbeing analysis (2024-2025)
