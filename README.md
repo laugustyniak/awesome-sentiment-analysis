@@ -146,6 +146,8 @@ If you want to contribute to this list (please do), send me a pull request or co
 
 * [SentiMental - Putting the Mental in Sentimental in js](https://github.com/thinkroth/Sentimental) - Sentiment analysis tool for node.js based on the AFINN-111 wordlist. Version 1.0 introduces performance improvements making it both the first, and now fastest, AFINN backed Sentiment Analysis tool for node.
 
+* [Ruby, Classifier](https://github.com/cardmagic/classifier) - Ruby text classification library (Naive Bayes, LSI, k-Nearest Neighbors, Logistic Regression) with a CLI and pre-trained sentiment and emotion models.
+
 [Back to Top](#table-of-contents)
 
 ### Aspect-based Sentiment Analysis
