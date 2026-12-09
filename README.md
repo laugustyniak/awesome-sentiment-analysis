@@ -345,6 +345,7 @@ If you want to contribute to this list (please do), send me a pull request or co
     * [FinBERT](https://huggingface.co/ProsusAI/finbert) - BERT fine-tuned on financial texts (ProsusAI)
     * [ModernFinBERT](https://huggingface.co/tabularisai/ModernFinBERT) - Latest financial sentiment model based on the ModernBERT architecture; reports improved performance over earlier FinBERT variants (see model card for benchmarks, accessed July 2025)
     * [BloombergGPT](https://www.bloomberg.com/company/press/bloomberggpt-50-billion-parameter-llm-tuned-finance/) - 50B parameter LLM for financial NLP including sentiment analysis
+    * [Financial Sentiment](https://huggingface.co/arsentev-ai/finbert-alternative-financial-sentiment) - Open MIT-licensed DeBERTa-v3 model that labels English financial text as positive, negative or neutral; runs locally on CPU
 
 * **Healthcare/Mental Health**
     * [MentalRoBERTa](https://huggingface.co/mental/mental-roberta-base) - RoBERTa-base model trained on mental health-related posts from Reddit for multi-label classification of mental health topics (e.g., depression, anxiety, PTSD, self-harm, suicidal ideation); intended for research use only and not as a diagnostic tool or crisis service
