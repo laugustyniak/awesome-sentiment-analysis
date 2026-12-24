@@ -370,6 +370,7 @@ Multimodal sentiment analysis combines text, images, video, and audio to underst
 ### Overview
 
 * Multimodal Aspect-based Sentiment Analysis (MABSA) has become a core NLP task as user-generated content increasingly includes multiple modalities (text, images, video) (2024-2025)
+* [Awesome-MLLM-MSA](https://mmac-framework.github.io/Awesome-MLLM-MSA/) - A protocol-audited, machine-readable index of LLM/MLLM multimodal sentiment analysis papers, datasets, and benchmarks. It keeps aligned vs. unaligned, Has-0 vs. Non-0, complete-modality, and missing-modality evaluations separate. ([code](https://github.com/MMAC-Framework/Awesome-MLLM-MSA)) (2026)
 * Vision-language models demonstrate remarkable potential by integrating visual and textual information to enhance sentiment classification accuracy
 * Critical challenges include capturing key information across modalities, achieving cross-modal alignment, and narrowing the semantic gap between image and text
 
