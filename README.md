@@ -974,6 +974,8 @@ classification task and provide a general solution for BERT fine-tuning
 
 * [Build a brand monitoring agent](https://superhighway.walls.sh/guides/brand-monitoring-agent) - Python tutorial that searches news and the web for brand mentions, scrapes the full content, and uses an LLM to classify each mention's sentiment (positive/neutral/negative) and urgency for a daily digest.
 
+* [How to Write Sentiment Annotation Guidelines](https://groundsetdata.com/guides/how-to-write-sentiment-annotation-guidelines) - guide to defining sentiment labels and handling mixed, neutral, sarcastic and negated text
+
 [Back to Top](#table-of-contents)
 
 ## Books
